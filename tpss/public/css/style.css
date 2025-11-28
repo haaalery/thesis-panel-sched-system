@@ -1,0 +1,58 @@
+/* --- Clean Professional Theme --- */
+
+/* Standard Font */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f4f6f9; /* Light gray background */
+    color: #333;
+}
+
+/* Navbar overrides */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Auth Cards (Login/Register) */
+.auth-card {
+    max-width: 450px;
+    margin: 3rem auto;
+    border: none;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Soft, professional shadow */
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #0d6efd; /* Standard Bootstrap Blue */
+    border-color: #0d6efd;
+}
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+/* General Cards */
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}   
+
+/* Notification Badge */
+.badge-notifications {
+    font-size: 0.7em;
+    position: relative;
+    top: -8px;
+    right: -5px;
+}
+
+/* Helper to override the old 'permanent-marker' class if it still exists in HTML */
+.permanent-marker-font {
+    font-family: inherit !important; /* Forces it back to standard font */
+    font-weight: 700; /* Makes it bold instead */
+}
+
+.text-primary-red {
+    color: #0d6efd !important; /* Overrides red text to blue */
+}
